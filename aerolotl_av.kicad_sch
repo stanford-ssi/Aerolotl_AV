@@ -189,16 +189,6 @@
 		)
 		(uuid "1fabc16a-febc-4a24-8ce8-9230206d548b")
 	)
-	(wire
-		(pts
-			(xy 250.19 87.63) (xy 271.78 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "21ae946c-be00-478f-be4e-a08ece849d10")
-	)
 	(bus
 		(pts
 			(xy 250.19 97.79) (xy 293.37 97.79)
@@ -821,16 +811,6 @@
 	)
 	(wire
 		(pts
-			(xy 271.78 52.07) (xy 293.37 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e9677da3-2b79-4f94-bd33-1d28dfe1e9f4")
-	)
-	(wire
-		(pts
 			(xy 134.62 107.95) (xy 111.76 107.95)
 		)
 		(stroke
@@ -848,16 +828,6 @@
 			(type default)
 		)
 		(uuid "f3fd0b49-815d-4818-bc19-d6e81f7cb4fe")
-	)
-	(wire
-		(pts
-			(xy 271.78 87.63) (xy 271.78 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f565ee49-81cd-4ae4-bc56-53ebd0761659")
 	)
 	(wire
 		(pts
@@ -1533,16 +1503,6 @@
 				(justify left)
 			)
 		)
-		(pin "LED" output
-			(at 293.37 52.07 180)
-			(uuid "0e82fa74-4286-4277-a957-6dfa0c00deaa")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(instances
 			(project "aerolotl_av"
 				(path "/3f5bc5ea-feaa-4ed9-b0e0-c918b1fb5754"
@@ -2049,16 +2009,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-		(pin "MCU_LED" output
-			(at 250.19 87.63 0)
-			(uuid "b84ae882-2b54-455a-bd1f-348c36319bad")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 		(pin "PWR_STS" input

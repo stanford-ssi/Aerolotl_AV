@@ -163,10 +163,10 @@
         "min_silk_clearance": 0.15,
         "min_text_height": 0.8,
         "min_text_thickness": 0.15,
-        "min_through_hole_diameter": 0.3,
+        "min_through_hole_diameter": 0.25,
         "min_track_width": 0.09,
         "min_via_annular_width": 0.1,
-        "min_via_diameter": 0.5,
+        "min_via_diameter": 0.45,
         "solder_mask_to_copper_clearance": 0.0,
         "use_height_for_length_calcs": true
       },
@@ -256,6 +256,10 @@
         {
           "diameter": 0.0,
           "drill": 0.0
+        },
+        {
+          "diameter": 0.45,
+          "drill": 0.25
         },
         {
           "diameter": 0.6,
@@ -1022,9 +1026,33 @@
           "label": "Power",
           "name": "Power",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Module PN",
+          "name": "Module PN",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Mating Part",
+          "name": "Mating Part",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Module",
+          "name": "Module",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Module Mfr",
+          "name": "Module Mfr",
+          "show": false
         }
       ],
-      "filter_string": "",
+      "filter_string": "J2",
       "group_symbols": true,
       "include_excluded_from_bom": true,
       "name": "",
@@ -1130,7 +1158,7 @@
         "uuid": "3f5bc5ea-feaa-4ed9-b0e0-c918b1fb5754"
       }
     ],
-    "used_designators": "#FLG1-10,#FLG13-14,F1-2,F8-10,FL1,D1-10,#PWR1-142,#PWR148-163,#PWR305-316,Y1-3,BZ1,R1-56,R64-65,H1-3,BT1-5,L1,X1-2,J1-14,J16,J19-21,AE1-2,U1-14,SW1-3,FB1,FB3,C1-46,C49-51,C55-76,C79-84,SAW2,Q1-8,TP1-11",
+    "used_designators": "TP1-11,Q1-8,SAW2,C1-46,C49-51,C55-76,C79-84,SW1-3,FB1,FB3,U1-14,AE1-2,J1-14,J16,J19-21,X1-2,L1,BT1-5,H1-3,R1-56,R64-65,BZ1,Y1-3,#PWR1-142,#PWR148-163,#PWR305-316,D1-10,FL1,F1-2,F8-10,#FLG1-10,#FLG13-14",
     "variants": []
   },
   "sheets": [
